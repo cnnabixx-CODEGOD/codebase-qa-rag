@@ -2,3 +2,5 @@
   "name": "codebase-qa-rag",
   "version": "1.0.0",
   "type": "module",
+  "description": "Ask questions about a codebase and get answers with file:line citation...",
+  "main": "src/cli.js",
