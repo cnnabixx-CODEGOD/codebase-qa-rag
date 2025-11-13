@@ -4,3 +4,6 @@
   "type": "module",
   "description": "Ask questions about a codebase and get answers with file:line citation...",
   "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
