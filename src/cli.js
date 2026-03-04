@@ -2,3 +2,4 @@ import { runCli } from './cli.js';
 
 const P_NAME = 'codebase-qa-rag';
 const P_SHORT = 'codebase qa rag';
+const P_DESC = 'Ask questions about a codebase and get answers with file:line citations using code-aware retrieval';
