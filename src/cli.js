@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`CodebaseQaRag. Welcome to codebase qa rag! This is a minimal demo. Run npm start for the real CLI.`);
+}
